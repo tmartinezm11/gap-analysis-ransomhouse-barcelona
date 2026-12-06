@@ -81,5 +81,5 @@ Technical Root Cause, Attack-Chain Enabler and Business & Regulatory Impact
 
 ## 👤 Autor
 
-**Toni Martínez** — *Junior Cybersecurity & Data Analyst | SQL • Power BI • DAX • Power Query*  
+**Toni Martínez** — *Junior Cybersecurity & Data Analyst | 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tonimartinezmartinez/) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/tmartinezm11)
