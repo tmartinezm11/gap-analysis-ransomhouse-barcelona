@@ -76,3 +76,10 @@ Technical Root Cause, Attack-Chain Enabler and Business & Regulatory Impact
 | **Phase 2 (3-6 months)** | Implement network microsegmentation between clinical, laboratory and administrative operations, alongside a comprehensive update of the IT/biomedical Asset Inventory and IP Addressing Plan (including legacy systems.) | `PR.IR-01` & `ID.AM-01/02` | Tier 3 | Updated network architecture diagram, complete IT Asset Inventory and IP Addressing Plan, and verified firewall ACL rulesets blocking unauthorized east-west traffic. |
 | **Phase 2 (3-6 months)** | Deploy 24/7 behavioral EDR and outbound DLP / egress anomaly alerting, integrated with the regional SOC | `DE.CM-01/09` | Tier 3 | Asset & Agent Coverage Report (>=98% endpoints), Agent Health & Policy Status report, Egress & DLP Use Cases Matrix, Exfiltration Test Report, and documented Alert Triage Evidence. |
 | **Phase 3 (6-12 months)** | Establish a joint Clinical-IT Risk Committee with a formal executive risk-acceptance workflow, and conduct periodic recovery drills as mandated by Spain's Esquema Nacional de Seguridad (ENS) and the European NIS2 Directive. | `GV.RM-01`, `RS.MA-01` & `RC.RP-01/02/05` | Tier 3 | Risk Committee Charter (Terms of Reference), updated Risk Management Policy, Governance RACI Matrix, Committee Meeting Minutes demonstrating formal establishment, signed-off Risk Register, and Tabletop Exercise (TTX) / Technical Restoration Drill After-Action Reports (AAR) validating RTO compliance. |
+
+---
+
+## 👤 Autor
+
+**Toni Martínez** — *Junior Cybersecurity & Data Analyst | SQL • Power BI • DAX • Power Query*  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tonimartinezmartinez/) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/tmartinezm11)
